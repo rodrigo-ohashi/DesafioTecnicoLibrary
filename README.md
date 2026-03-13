@@ -72,19 +72,24 @@ Repositório (Github): **DesafioTecnicoLibrary**
     2. Abra o projeto no Visual Studio
         - Carregar o projeto DesafioTecnicoLibraryAPI.slnx;
 
-    3. Acesse a API:
+    3. Criar banco de dados via Migration:
+        - dotnet ef migrations add InitialCreate
+        - dotnet ef database update
+        - dotnet ef migrations remove
+
+    5. Acesse a API:
         - http://localhost:7279/swagger
 
-    4. Abra o projeto no VS COde (DesafioTecnicoSPA)
+    5. Abra o projeto no VS COde (DesafioTecnicoSPA)
         - Selecionar a pasta ./DesafioTecnicoLibrarySPA
     
-    5. Atualizar dependências
+    6. Atualizar dependências
         - npm install
 
-    6. Acesse aplicação SPA
+    7. Acesse aplicação SPA
         - ng serve
 
-    7. Acesse a API:
+    8. Acesse a API:
         - http://localhost:4200
 
 </br>
