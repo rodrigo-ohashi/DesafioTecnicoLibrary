@@ -1,0 +1,147 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Rodrigo\\Cursos\\TesteTecnico\\DesafioTecnicoLibraryAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B9C88799-3900-4B1A-9678-9A9F67DBF00B}|Library.API\\Library.API.csproj|c:\\rodrigo\\cursos\\testetecnico\\desafiotecnicolibraryapi\\library.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9C88799-3900-4B1A-9678-9A9F67DBF00B}|Library.API\\Library.API.csproj|solutionrelative:library.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/LibraryDb/True/SqlTable/dbo.Autores.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/LibraryDb/True/SqlTable/dbo.Generos.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/LibraryDb/True/SqlTable/dbo.Livros.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B4998C3-8127-4D7C-8248-96CA51153D73}|Library.Teste\\Library.Teste.csproj|c:\\rodrigo\\cursos\\testetecnico\\desafiotecnicolibraryapi\\library.teste\\autorcontrollerteste.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B4998C3-8127-4D7C-8248-96CA51153D73}|Library.Teste\\Library.Teste.csproj|solutionrelative:library.teste\\autorcontrollerteste.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B4998C3-8127-4D7C-8248-96CA51153D73}|Library.Teste\\Library.Teste.csproj|c:\\rodrigo\\cursos\\testetecnico\\desafiotecnicolibraryapi\\library.teste\\livrocontrollerteste.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B4998C3-8127-4D7C-8248-96CA51153D73}|Library.Teste\\Library.Teste.csproj|solutionrelative:library.teste\\livrocontrollerteste.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B4998C3-8127-4D7C-8248-96CA51153D73}|Library.Teste\\Library.Teste.csproj|c:\\rodrigo\\cursos\\testetecnico\\desafiotecnicolibraryapi\\library.teste\\generocontrollerteste.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B4998C3-8127-4D7C-8248-96CA51153D73}|Library.Teste\\Library.Teste.csproj|solutionrelative:library.teste\\generocontrollerteste.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Rodrigo\\Cursos\\TesteTecnico\\DesafioTecnicoLibraryAPI\\Library.API\\Program.cs",
+              "RelativeDocumentMoniker": "Library.API\\Program.cs",
+              "ToolTip": "C:\\Rodrigo\\Cursos\\TesteTecnico\\DesafioTecnicoLibraryAPI\\Library.API\\Program.cs",
+              "RelativeToolTip": "Library.API\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T19:58:53.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "dbo.Generos [Dados]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/LibraryDb/True/SqlTable/dbo.Generos.sql",
+              "ToolTip": "dbo.Generos [Dados]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-03-12T19:22:50.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "dbo.Autores [Dados]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/LibraryDb/True/SqlTable/dbo.Autores.sql",
+              "ToolTip": "dbo.Autores [Dados]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-03-12T19:22:46.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "dbo.Livros [Dados]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/LibraryDb/True/SqlTable/dbo.Livros.sql",
+              "ToolTip": "dbo.Livros [Dados]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-03-12T19:21:59.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AutorControllerTeste.cs",
+              "DocumentMoniker": "C:\\Rodrigo\\Cursos\\TesteTecnico\\DesafioTecnicoLibraryAPI\\Library.Teste\\AutorControllerTeste.cs",
+              "RelativeDocumentMoniker": "Library.Teste\\AutorControllerTeste.cs",
+              "ToolTip": "C:\\Rodrigo\\Cursos\\TesteTecnico\\DesafioTecnicoLibraryAPI\\Library.Teste\\AutorControllerTeste.cs",
+              "RelativeToolTip": "Library.Teste\\AutorControllerTeste.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwDMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T16:45:58.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LivroControllerTeste.cs",
+              "DocumentMoniker": "C:\\Rodrigo\\Cursos\\TesteTecnico\\DesafioTecnicoLibraryAPI\\Library.Teste\\LivroControllerTeste.cs",
+              "RelativeDocumentMoniker": "Library.Teste\\LivroControllerTeste.cs",
+              "ToolTip": "C:\\Rodrigo\\Cursos\\TesteTecnico\\DesafioTecnicoLibraryAPI\\Library.Teste\\LivroControllerTeste.cs",
+              "RelativeToolTip": "Library.Teste\\LivroControllerTeste.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T16:38:12.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GeneroControllerTeste.cs",
+              "DocumentMoniker": "C:\\Rodrigo\\Cursos\\TesteTecnico\\DesafioTecnicoLibraryAPI\\Library.Teste\\GeneroControllerTeste.cs",
+              "RelativeDocumentMoniker": "Library.Teste\\GeneroControllerTeste.cs",
+              "ToolTip": "C:\\Rodrigo\\Cursos\\TesteTecnico\\DesafioTecnicoLibraryAPI\\Library.Teste\\GeneroControllerTeste.cs",
+              "RelativeToolTip": "Library.Teste\\GeneroControllerTeste.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwDQAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T16:31:56.88Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
